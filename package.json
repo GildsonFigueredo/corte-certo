@@ -1,0 +1,20 @@
+{
+  "name": "corte-certo-barbearia",
+  "version": "1.0.0",
+  "description": "Sistema completo de agendamento online e gestão para barbearias inspirado no modelo Corte Certo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "barbearia",
+    "agendamento",
+    "agenda",
+    "barbershop",
+    "corte-certo",
+    "whatsapp",
+    "google-calendar"
+  ],
+  "author": "Corte Certo",
+  "license": "MIT"
+}
