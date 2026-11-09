@@ -189,6 +189,7 @@ function seedData() {
   `);
 
   insertService.run('Corte Masculino Premium', 'Corte com visagismo, tesoura e máquina, finalização com pomada modeladora e lavagem.', 35, 45.00, 'Cabelo', 'scissors');
+  insertService.run('Corte Feminino Premium', 'Corte com tesoura com lavagem, hidratação e secado no secador.', 60, 100.00, 'Cabelo', 'scissors');
   insertService.run('Barboterapia & Alinhamento', 'Alinhamento completo, toalha quente aromatizada, massagem facial e hidratação com óleo nobre.', 30, 40.00, 'Barba', 'sparkles');
   insertService.run('Combo Tradicional (Corte + Barba)', 'A combinação perfeita: corte completo com acabamento impecável e barboterapia relaxante.', 60, 75.00, 'Combos', 'flame');
   insertService.run('Degradê Navalhado (Skin Fade)', 'Acabamento ultra raspado na navalha com transição perfeita e esfoliação.', 45, 55.00, 'Cabelo', 'zap');

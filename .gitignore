@@ -17,3 +17,11 @@ Thumbs.db
 # Build / output
 dist/
 build/
+
+# SQLite database (gerado em runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Arquivo de controle interno
+exit
