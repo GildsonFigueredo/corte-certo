@@ -14,7 +14,7 @@ RUN npm install
 COPY . .
 
 # Expor a porta usada pelo servidor
-EXPOSE 3000
+EXPOSE 8080
 
 # Comando para iniciar a aplicação
 CMD ["node", "server.js"]

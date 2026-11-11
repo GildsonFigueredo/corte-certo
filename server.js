@@ -7,7 +7,7 @@ const { db, initDb, verifyPassword } = require('./database');
 // Initialize database
 initDb();
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
 // In-memory session store (simple token -> user)
