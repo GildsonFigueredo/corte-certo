@@ -23,7 +23,7 @@ npm start
 ```
 
 ### 3. Acessar no navegador:
-Abra seu navegador em: **(https://corte-certo-529930594032.southamerica-east1.run.app/)**
+Abra seu navegador em: **(https://corte-certo-250538932962.southamerica-east1.run.app/)**
 
 ---
 
